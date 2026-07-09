@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root{
+  --primary : hsl(256, 26%, 20%);
+  --primary-950 :hsl(256, 26%, 20%);
+  --primary-500 :hsl(216, 30%, 68%);
+
+  --gray-950 : hsl(270, 9%, 17%);
+  --gray-750 : hsl(273, 4%, 51%);
+  --gray-50 : hsl(0, 0%, 98%);
+  --gray-0 : #fff;
+
+}
+
+body{
+  background-color: var(--gray-0);
+}
+
+.container{
+  max-width: 1440px;
+  margin: auto;
+}
+
+.heading{
+  font-family: "DM Serif Display", serif;
+}
+
+
+.body{
+  font-family: "Karla", sans-serif;
+}
+
+.link{
+  font-family: "Karla", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .2;
+  color :  var(--gray-750);
+  cursor: pointer;
+}
+
+.mob-link{
+  font-family: "Karla", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .2;
+  color :  var(--gray-50);
+  cursor: pointer;
+}
+
+
+.btn{
+  font-family: "Karla", sans-serif;
+  cursor: pointer;
+}
+
+.primary-background{
+  background-color : var(--primary);
+}
+
+.primary-foreground{
+  color : var(--gray-50);
+}
+
+.background{
+  background-color : var(--gray-0);
+}
+.dark-background{
+  background-color : var(--gray-950);
+}
+
+.muted-background{
+  background-color : var(--gray-50);;
+}
+
+.foreground{
+  color : var(--gray-950);
+}
+
+.link:hover{
+  color: var(--gray-950);
+}
+
+.foreground-subtle{
+  color :  var(--gray-750);
+}
+
+.social-link:hover{
+  filter: brightness(.0);
+}
+
+.hide-scroll{
+  height: 100vh;
+  overflow: hidden;
+}
+
+.mob-menu-container{
+  height: calc(100vh - 86px);
+}
